@@ -2,6 +2,8 @@
 
 This directory contains an EasyPanel template for the official OpenBot Docker image.
 
+The default EasyPanel service name is `openbotV2`.
+
 ## Included
 
 - Official image: `ghcr.io/openbot-hub/openbot:latest`

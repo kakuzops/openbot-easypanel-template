@@ -3,7 +3,7 @@
     {
       "type": "app",
       "data": {
-        "serviceName": "openbot",
+        "serviceName": "openbotV2",
         "source": {
           "type": "image",
           "image": "ghcr.io/openbot-hub/openbot:latest"

@@ -25,7 +25,7 @@ schema:
     appServiceName:
       type: string
       title: App Service Name
-      default: openbot
+      default: openbotV2
     appServiceImage:
       type: string
       title: App Service Image
