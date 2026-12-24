@@ -4,7 +4,8 @@ This directory contains an EasyPanel template for the official OpenBot Docker im
 
 ## Included
 
-- Official image: `ghcr.io/openbot-hub/openbot`
+- Official image: `ghcr.io/openbot-hub/openbot:latest`
+- Automatically follows the latest published OpenBot release when redeployed
 - Persistent named volume mounted at `/data`
 - `SYS_ADMIN` capability required by the Electron sandbox
 - No domain or public port, matching OpenBot's Docker documentation

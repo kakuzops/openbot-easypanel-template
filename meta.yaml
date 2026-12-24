@@ -29,8 +29,8 @@ schema:
     appServiceImage:
       type: string
       title: App Service Image
-      description: Use a full OpenBot release tag; avoid latest for reproducible deployments.
-      default: ghcr.io/openbot-hub/openbot:0.95.0
+      description: Official OpenBot image. The default follows the latest published release.
+      default: ghcr.io/openbot-hub/openbot:latest
   required:
     - appServiceName
     - appServiceImage
