@@ -1,0 +1,27 @@
+{
+  "services": [
+    {
+      "type": "app",
+      "data": {
+        "serviceName": "openbot",
+        "source": {
+          "type": "image",
+          "image": "ghcr.io/openbot-hub/openbot:latest"
+        },
+        "deploy": {
+          "capAdd": [
+            "SYS_ADMIN"
+          ],
+          "zeroDowntime": false
+        },
+        "mounts": [
+          {
+            "type": "volume",
+            "name": "data",
+            "mountPath": "/data"
+          }
+        ]
+      }
+    }
+  ]
+}
