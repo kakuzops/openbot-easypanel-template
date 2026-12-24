@@ -1,0 +1,55 @@
+name: OpenBot
+description: >-
+  OpenBot is a local-first workspace for running a team of AI agents on a
+  self-hosted server. This EasyPanel template deploys the official OpenBot
+  Linux container with persistent data storage.
+instructions: >-
+  After deployment, open the service Shell and run `openbot login`. For a
+  delegated setup, use `openbot login --claim`. To pair the phone app, run
+  `openbot mobile-connect` and scan the displayed code. OpenBot has no web
+  interface and does not publish a port; use openbot.run/app or the desktop or
+  mobile app with the account used to log in.
+changeLog:
+  - date: 2026-12-24
+    description: Initial OpenBot template.
+links:
+  - label: Website
+    url: https://openbot.run
+  - label: Documentation
+    url: https://github.com/openbot-hub/openbot/blob/main/docs/docker.md
+  - label: Github
+    url: https://github.com/openbot-hub/openbot
+schema:
+  type: object
+  properties:
+    appServiceName:
+      type: string
+      title: App Service Name
+      default: openbot
+    appServiceImage:
+      type: string
+      title: App Service Image
+      description: Use a full OpenBot release tag; avoid latest for reproducible deployments.
+      default: ghcr.io/openbot-hub/openbot:0.95.0
+  required:
+    - appServiceName
+    - appServiceImage
+benefits:
+  - title: Self-hosted AI workspace
+    description: Keep OpenBot data and agent workspaces on your own server.
+  - title: Official multi-architecture image
+    description: Uses the official OpenBot image for linux/amd64 and linux/arm64.
+  - title: Persistent by default
+    description: Conversations, agents, attachments, and sign-ins are stored in a named volume.
+features:
+  - title: Desktop and mobile clients
+    description: Connect using the OpenBot desktop app, iPhone app, or openbot.run/app.
+  - title: Remote agent execution
+    description: Runs the Linux server container as a remote host for your account.
+  - title: No public port required
+    description: OpenBot connects outbound and uses the account service for client access.
+tags:
+  - AI
+  - Developer Tools
+  - Self-Hosted
+  - Open Source
